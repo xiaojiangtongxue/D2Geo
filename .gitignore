@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.vscode/
+
+checkpoints/
+results/
+logs/
+cases/
+tflogs/
+
+*.pt
+*.pth
+*.ckpt
+
+.env
+.env.*

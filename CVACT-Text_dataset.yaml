@@ -1,0 +1,26 @@
+hf_endpoint: "https://huggingface.co"
+
+custom_paths:
+  - "/path/to/EVA/EVA-CLIP/rei"
+
+pretrained_paths:
+  openclip_l14: "/path/to/weights/openclip-L.bin"
+  openclip_h14: "/path/to/weights/openclip-H.bin"
+  eva2_clip_b16: "/path/to/weights/eva02_CLIP_B_16/open_clip_pytorch_model.bin"
+  eva2_clip_l14_336: "/path/to/weights/eva02_CLIP_L_14/open_clip_pytorch_model.bin"
+  blip_b: "/path/to/weights/blip-itm-base-coco"
+  blip_l: "/path/to/weights/blip-itm-large-coco"
+
+paths:
+  # Image
+  sat_root_dir: "/path/to/datasets/CVACT-Text/satview_polish"
+
+  # Annotation
+  trainset_path: "/path/to/datasets/CVACT-Text/annotation/train.json"
+  testset_path: "/path/to/datasets/CVACT-Text/annotation/test.json"
+
+  # Results
+  checkpoint_dir: "./checkpoints"
+  result_dir: "./results"
+  case_dir: "./cases"
+  log_dir: "./logs"
