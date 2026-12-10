@@ -1,6 +1,6 @@
-# D2Geo: Direction-aware Geo-Soft Contrastive Learning for Cross-view Geo-localization
+# D2Geo: Direction-Guided and Distance-Aware Network for Cross-View Text-to-Satellite Geo-Localization
 
-Official implementation of D2Geo — a cross-view geo-localization framework that enhances CLIP with a **Directional Spatial Decoder (DSD)** and **GeoSoftInfoNCE** loss for geographic-aware representation learning.
+Official implementation of D2Geo — a cross-view text-to-satellite geo-localization framework that enhances CLIP with a **Directional Spatial Decoder (DSD)** and **GeoSoftInfoNCE** loss for geographic-aware representation learning.
 
 > **Based on code from [CVG-Text](https://github.com/yejy53/CVG-Text) — thanks to the original authors.**
 
